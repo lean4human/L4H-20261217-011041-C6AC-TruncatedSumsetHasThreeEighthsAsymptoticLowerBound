@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-011041-C6AC-TruncatedSumsetHasThreeEighthsAsymptoticLowerBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "71f657dc25b3dc6f25f521b31f8f85cc7f61d185c5467017b36ba0fd2c975c02",
+      "source": {
+        "revision": "ae97a625e8ee70f9c6d727cff405e78480f8c406",
+        "path": "README.md",
+        "sha256": "1e7f7c19c3ff90d9b9f624d43c01d6f5d769f9a16f64aea204f42dc35ecf8f8d",
+        "authors": [
+          "Paul Erdős",
+          "Róbert Freud"
+        ],
+        "locator": "Proposition 1, printed page 203, the left inequality with coefficient three eighths.",
+        "prior_credit": "Paul Erdős and Róbert Freud established the two asymptotic inequalities in Proposition 1. Thomas F. Bloom records them in the formulation of Erdős Problem 819."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every $\\varepsilon>0$, all sufficiently large $N$ satisfy $f(N)\\ge (3/8-\\varepsilon)N$.",
+          "title": "Erdős–Freud three-eighths lower bound for truncated sumsets",
+          "value": "This records the guaranteed number of distinct sums available below the cutoff for an admissible set."
+        },
+        "zh": {
+          "statement": "对每个 $\\varepsilon>0$，当 $N$ 充分大时，均有 $f(N)\\ge (3/8-\\varepsilon)N$。",
+          "title": "埃尔德什–弗洛伊德截断和集的八分之三渐近下界",
+          "value": "这个命题给出满足条件的集合在截断区间内可达到的不同二元和个数的保证。"
+        }
+      }
+    }
+  }
 }
